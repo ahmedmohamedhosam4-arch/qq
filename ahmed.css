@@ -1,0 +1,121 @@
+body{
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+  margin:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  color:#333;
+}
+.home-container{
+  text-align:center;
+}
+.panel-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:40px;
+}
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:15px;
+  width:220px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+  transform: scale(1.05);
+  box-shadow:0 12px 30px rgba(0,0,0,0.3);
+}
+.panel h2{
+  margin:0 0 10px 0;
+  color:#333;
+}
+.panel p{
+  font-size:14px;
+  color:#666;
+}
+.open-btn{
+  margin-top:15px;
+  padding:10px 16px;
+  border:none;
+  border-radius:10px;
+  background:#74ebd5;
+  color:#fff;
+  cursor:pointer;
+  font-weight:bold;
+  transition: background 0.3s ease;
+}
+.open-btn:hover{
+  background:#4ac9c1;
+}
+.form-popup{
+  position:fixed;
+  top:0; left:0; right:0; bottom:0;
+  background:rgba(0,0,0,0.5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  pointer-events:none;
+  transition: opacity 0.3s ease;
+}
+.form-popup.active{
+  opacity:1;
+  pointer-events:auto;
+}
+.form-popup form{
+  background:#fff;
+  color:#333;
+  padding:25px;
+  border-radius:15px;
+  width:320px;
+  text-align:left;
+  transform: translateY(-50px);
+  transition: transform 0.3s ease;
+}
+.form-popup.active form{
+  transform: translateY(0);
+}
+.form-popup h3{
+  margin-top:0;
+  color:#333;
+}
+.form-popup input{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.form-popup button{
+  margin-top:12px;
+  padding:10px 16px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+.close-btn{
+  background:#eee;
+  color:#333;
+  margin-left:10px;
+}
+
+
+
+
+@media (max-width:600px){
+  .panel-container{
+    flex-direction: column;
+    gap:20px;
+    align-items:center;
+  }
+  .card{
+    width:90%; /* تأخذ 90% من عرض الشاشة */
+  }
+  .form-popup form{
+    width:90%;
+  }
+}

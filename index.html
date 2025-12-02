@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Attendance - Home</title>
+<link rel="stylesheet" href="ahmed.css">
+</head>
+<body>
+<div class="home-container">
+  <h1>Welcome to Smart Attendance System</h1>
+
+  <div class="panel-container">
+    <div class="card panel" id="studentPanel">
+      <h2>Student</h2>
+      <p>Register with your Student ID</p>
+      <button class="open-btn" data-target="studentForm">Student Register</button>
+    </div>
+
+    <div class="card panel" id="doctorPanel">
+      <h2>Doctor</h2>
+      <p>Create your doctor account</p>
+      <button class="open-btn" data-target="doctorForm">Doctor Register</button>
+    </div>
+  </div>
+
+  <!-- Pop-up Forms -->
+  <div class="form-popup" id="studentForm">
+    <form>
+      <h3>Student Registration</h3>
+      <label>Student ID:</label>
+      <input type="number" id="studentID" placeholder="2413003 - 2513802" required>
+      <button type="submit">Register</button>
+      <button type="button" class="close-btn">Cancel</button>
+    </form>
+  </div>
+
+  <div class="form-popup" id="doctorForm">
+    <form>
+      <h3>Doctor Registration</h3>
+      <label>Name:</label>
+      <input type="text" id="doctorName" required>
+      <label>Email:</label>
+      <input type="email" id="doctorEmail" required>
+      <label>Password:</label>
+      <input type="password" id="doctorPass" required>
+      <button type="submit">Register</button>
+      <button type="button" class="close-btn">Cancel</button>
+    </form>
+  </div>
+</div>
+
+<script src="ahmed.java"></script>
+</body>
+</html>
